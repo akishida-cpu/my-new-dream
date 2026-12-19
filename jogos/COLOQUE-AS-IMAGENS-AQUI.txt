@@ -1,0 +1,8 @@
+Coloque aqui as 3 imagens dos jogos, com estes nomes exatos:
+
+  fortnite.jpg
+  valorant.jpg
+  seaofthieves.jpg
+
+Imagens na vertical (ex.: 600x800) ficam melhores.
+Enquanto a imagem não existir, o site mostra um quadrado escuro com o nome do jogo.

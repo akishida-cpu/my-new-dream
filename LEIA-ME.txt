@@ -1,0 +1,21 @@
+# Site do theulz
+
+## Publicar no GitHub Pages
+1. Entre em https://github.com e crie um repositório público chamado `meu-site`.
+2. Descompacte este ZIP.
+3. No repositório, clique em **Add file > Upload files**.
+4. Envie `index.html` e `fundo.jpg` (os dois precisam ficar na raiz do repositório).
+5. Clique em **Commit changes**.
+6. Abra **Settings > Pages**.
+7. Em **Build and deployment**, escolha **Deploy from a branch**.
+8. Selecione a branch `main` e a pasta `/ (root)`, depois clique em **Save**.
+
+O endereço ficará parecido com:
+`https://SEU-USUARIO.github.io/meu-site/`
+
+A música é incorporada pelo player oficial do Spotify; por regras dos navegadores, ela não começa automaticamente. A pessoa precisa tocar em play.
+
+## Sobre a música
+Navegadores não deixam tocar som sem o visitante interagir. Por isso o site abre com uma tela "entrar":
+ao tocar nela, a música começa na hora. Depois há um botão redondo no canto para pausar/tocar.
+Se o visitante não estiver logado no Spotify, o player toca só um trecho de 30 segundos (regra do Spotify).
